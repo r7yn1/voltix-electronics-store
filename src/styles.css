@@ -42,3 +42,10 @@ h1,h2,.logo{font-family:'El Messiri','IBM Plex Sans Arabic',serif}
 .app.rtl h1,.app.rtl h2,.app.rtl h3{letter-spacing:0;line-height:1.5}
 .app.rtl .hero h1{font-size:clamp(34px,4.5vw,58px);line-height:1.5;margin:18px 0 24px}
 .app.rtl .hero h1 span{display:block;padding-block:2px}
+
+/* mobile hero fix */
+@media(max-width:620px){
+.app .hero-visual{height:auto}
+.app .hero-image{width:100%;max-width:340px;height:260px;border-radius:130px 130px 12px 12px}
+.app.rtl .hero h1,.app.ltr .hero h1{font-size:34px}
+}
