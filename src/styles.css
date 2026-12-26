@@ -49,3 +49,6 @@ h1,h2,.logo{font-family:'El Messiri','IBM Plex Sans Arabic',serif}
 .app .hero-image{width:100%;max-width:340px;height:260px;border-radius:130px 130px 12px 12px}
 .app.rtl .hero h1,.app.ltr .hero h1{font-size:34px}
 }
+
+/* dark mode gold text */
+:root[data-theme=dark] .app :is(h1,h2,h3){color:#d8b36a;text-shadow:0 2px 6px rgba(0,0,0,.6)}
